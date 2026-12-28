@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+public/pdfjs/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+.env*
+
+.playwright/
