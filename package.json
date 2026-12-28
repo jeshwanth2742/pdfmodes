@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "postinstall": "node scripts/assets.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build:pages": "node scripts/assets.mjs && next build && node scripts/verify-static.mjs"
   },
   "engines": {
     "node": ">=22.13.0"
